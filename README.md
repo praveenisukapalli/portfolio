@@ -1,6 +1,6 @@
 # Praveen Isukapalli Portfolio
 
-Personal portfolio for a Backend Engineer, built with vanilla HTML, CSS and JavaScript modules and served by a small Node.js server with **zero dependencies**.
+Personal portfolio for a Backend Developer, built with vanilla HTML, CSS and JavaScript modules and served by a small Node.js server with **zero dependencies**.
 
 ## Run locally
 
@@ -10,13 +10,13 @@ npm start      # http://localhost:3000 (set PORT to change it)
 
 ## Features
 
-- **Interactive terminal** in the About section: try `help`, `skills`, `projects`, `goto contact` or `sudo hire praveen`. Supports history (↑/↓), Tab completion and `Ctrl+L`.
+- **Hero intro** with the full company summary and small floating badges (company, degree, location) placed around the portrait.
 - **"How I build" system explorer**: animated, keyboard-accessible diagrams of the web backend, automated batch processing and delivery flows.
 - Light/dark theme with a View Transitions circular reveal, saved per visitor and applied before first paint (no flash).
 - Scroll progress bar, scroll-spy navigation, reveal animations, animated counters and cursor spotlight cards.
 - Contact form with inline validation, a character counter, toasts and a honeypot. It sends messages to your email through [Formspree](https://formspree.io) (set the form ID in `contactEndpoint` in `src/js/profile.js`).
 - Accessibility: skip link, focus-visible styles, ARIA tabs/listbox/dialog patterns, `prefers-reduced-motion` support, and a page that stays fully readable without JavaScript.
-- SEO: meta/Open Graph tags, JSON-LD `Person` schema and `robots.txt`. The browser-tab icon is `assets/avatar.webp`.
+- SEO: meta/Open Graph tags with a 1200×630 share image (`assets/og-image.jpg`), JSON-LD `Person` schema and `robots.txt`. The browser-tab icon is `assets/avatar.webp`. The share image is referenced by its raw GitHub URL so link previews work on any host; switch it to your own domain once you have one.
 
 ## Project structure
 
@@ -32,6 +32,7 @@ portfolio/
 │   │   ├── icons.svg                       # SVG sprite, used via <use href="assets/icons.svg#i-name">
 │   │   ├── profile.webp                    # Hero portrait (optimized from the original PNG)
 │   │   ├── avatar.webp                     # Navbar logo (face crop of profile.webp)
+│   │   ├── og-image.jpg                    # Link preview image for LinkedIn, WhatsApp, etc.
 │   │   └── Praveen_Isukapalli_Resume.pdf   # Served by every "Resume" button
 │   ├── css/                # Loaded in this order
 │   │   ├── tokens.css      # Design tokens (colors, fonts, spacing, motion) for both themes
@@ -42,18 +43,17 @@ portfolio/
 │   └── js/
 │       ├── theme-init.js   # Tiny blocking script: applies the saved theme before paint
 │       ├── main.js         # Entry module: boots each feature in isolation
-│       ├── profile.js      # Content data: terminal, system flows, contact endpoint, experience start date
-│       ├── dom.js          # Helpers: $, el(), icon(), goToSection()
+│       ├── profile.js      # Data: system flows, typing phrases, contact endpoint, experience start date
+│       ├── dom.js          # Helpers: $, el(), icon()
 │       ├── ui.js           # Theme, navigation, typing, scroll reveal, spotlight, toasts, clipboard
 │       ├── flows.js        # "How I build" system diagrams
-│       ├── terminal.js     # Interactive terminal
 │       └── contact.js      # Contact form (Formspree)
 ```
 
 ### Editing content
 
 - **Page copy** (about, experience, projects, awards…) lives in `src/index.html`.
-- **Interactive content** (terminal output, system flow diagrams, typing phrases, Formspree endpoint) lives in `src/js/profile.js`.
+- **Interactive content** (system flow diagrams, typing phrases, Formspree endpoint) lives in `src/js/profile.js`.
 - **Resume**: replace `src/assets/Praveen_Isukapalli_Resume.pdf`, keeping the same file name.
 
 ## Design system
@@ -66,7 +66,7 @@ All tokens live in `src/css/tokens.css` as CSS variables. Change them there and 
 | -------- | ------------------------------------------------------------------ | ------------- | ------------------------------------------- |
 | Headings | [Space Grotesk](https://fonts.google.com/specimen/Space+Grotesk)   | 500, 600, 700 | Titles, section headings, metrics           |
 | Body     | [Inter](https://fonts.google.com/specimen/Inter)                   | 400, 500, 600 | Paragraphs, buttons, form fields            |
-| Mono     | [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) | 400, 500      | Terminal, eyebrows, tags, keyboard hints    |
+| Mono     | [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) | 400, 500      | Photo labels, eyebrows, tags, 404 terminal  |
 
 Type scale: hero `clamp(2.2rem, 4.6vw, 3.6rem)`, section title `clamp(1.6rem, 3.2vw, 2.25rem)`, body `1rem` at line-height `1.7`.
 
@@ -83,7 +83,7 @@ Type scale: hero `clamp(2.2rem, 4.6vw, 3.6rem)`, section title `clamp(1.6rem, 3.
 | `--warning`  | `#FBBF24`                    | Warnings                               |
 | `--danger`   | `#F87171`                    | Validation errors                      |
 
-The terminal (`--term-*` tokens) stays dark in both themes.
+The terminal box on the 404 page (`--term-*` tokens) stays dark in both themes.
 
 **Themes**
 
@@ -114,12 +114,11 @@ Breakpoints: `1240px` (compact logo), `1024px` (bento reflow), `960px` (mobile m
 
 ### Page sections
 
-1. Hero: availability badge, typing headline, portrait photo and impact metrics
-2. About: summary, working principles and the interactive terminal
-3. Systems: interactive web backend, batch processing and delivery flow diagrams
-4. Skills: bento grid of the core stack and tool categories
-5. Experience: impact metrics and grouped achievements
-6. Projects: case-study cards with illustrative mockups
-7. Achievements: awards, certifications and education timeline
-8. Contact: contact links (with copy-to-clipboard) and a validated form
-9. Footer
+1. Hero: typing headline, company intro, portrait with detail labels and impact metrics
+2. Systems: interactive web backend, batch processing and delivery flow diagrams
+3. Skills: bento grid of the core stack and tool categories
+4. Experience: impact metrics and grouped achievements
+5. Projects: case-study cards with illustrative mockups
+6. Achievements: awards, certifications and education timeline
+7. Contact: email (with copy button) and phone, social icon links and a validated form
+8. Footer

@@ -113,49 +113,6 @@
 }
 
 /* ---------- Pills, chips & tags ---------- */
-.status-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.6rem;
-  padding: 0.4rem 0.9rem 0.4rem 0.7rem;
-  font-size: 0.85rem;
-  font-weight: 500;
-  color: var(--text);
-  background: color-mix(in srgb, var(--surface) 70%, transparent);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-full);
-  transition: border-color var(--transition);
-}
-
-.status-pill:hover {
-  border-color: var(--success);
-}
-
-.pulse {
-  position: relative;
-  width: 8px;
-  height: 8px;
-  background: var(--success);
-  border-radius: 50%;
-}
-
-.pulse::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: 50%;
-  background: var(--success);
-  animation: ping 2s var(--ease-out) infinite;
-}
-
-@keyframes ping {
-  75%,
-  100% {
-    transform: scale(2.6);
-    opacity: 0;
-  }
-}
-
 .pill {
   display: inline-flex;
   align-items: center;
@@ -324,27 +281,8 @@
   color: var(--term-muted);
 }
 
-.terminal-badge {
-  padding: 0.1rem 0.5rem;
-  font-size: 0.68rem;
-  color: var(--term-string);
-  background: rgba(52, 211, 153, 0.1);
-  border-radius: var(--radius-full);
-}
-
 .terminal-body {
-  height: 340px;
-  padding: 1.1rem 1.25rem 0.5rem;
-  overflow-y: auto;
-  overscroll-behavior: contain;
-  scrollbar-width: thin;
-  scrollbar-color: rgba(148, 163, 184, 0.25) transparent;
-}
-
-.terminal-body pre {
-  font: inherit;
-  white-space: pre-wrap;
-  word-break: break-word;
+  padding: 1.1rem 1.25rem 1.25rem;
 }
 
 .term-line {
@@ -352,9 +290,7 @@
   word-break: break-word;
 }
 
-.term-line + .term-line,
-.term-block + .term-line,
-.term-line + .term-block {
+.term-line + .term-line {
   margin-top: 0.15rem;
 }
 
@@ -371,81 +307,8 @@
   color: var(--term-muted);
 }
 
-.term-key {
-  color: var(--term-key);
-}
-
-.term-string {
-  color: var(--term-string);
-}
-
-.term-number {
-  color: var(--term-number);
-}
-
-.term-accent {
-  color: var(--term-accent);
-}
-
 .term-error {
   color: #fca5a5;
-}
-
-.terminal-body a {
-  color: var(--term-accent);
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-.terminal-input {
-  display: none;
-  align-items: center;
-  gap: 0.6rem;
-  padding: 0.7rem 1.25rem 0.95rem;
-}
-
-.js .terminal-input {
-  display: flex;
-}
-
-.terminal-input input {
-  flex: 1;
-  min-width: 0;
-  color: #fff;
-  background: transparent;
-  border: 0;
-  outline: none;
-  caret-color: var(--term-string);
-}
-
-.terminal-input input::placeholder {
-  color: var(--term-muted);
-}
-
-.terminal-chips {
-  display: none;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  padding: 0 1.25rem 1rem;
-}
-
-.js .terminal-chips {
-  display: flex;
-}
-
-.terminal-chips button {
-  padding: 0.2rem 0.6rem;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: var(--term-muted);
-  border: 1px solid var(--term-border);
-  border-radius: var(--radius-full);
-  transition: color var(--transition), border-color var(--transition);
-}
-
-.terminal-chips button:hover {
-  color: var(--term-accent);
-  border-color: var(--term-accent);
 }
 
 /* ---------- Toasts ---------- */

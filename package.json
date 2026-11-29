@@ -1,7 +1,7 @@
 {
   "name": "portfolio",
   "version": "1.0.0",
-  "description": "Praveen Isukapalli - Backend Engineer portfolio",
+  "description": "Praveen Isukapalli - Backend Developer portfolio",
   "main": "server.js",
   "private": true,
   "scripts": {
@@ -10,6 +10,5 @@
   "engines": {
     "node": ">=18"
   },
-  "author": "Praveen Isukapalli",
-  "license": "MIT"
+  "author": "Praveen Isukapalli"
 }

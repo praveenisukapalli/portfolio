@@ -1,6 +1,8 @@
+// Small DOM helpers shared by the other JS files.
 const SVG_NS = "http://www.w3.org/2000/svg";
 const ICON_SPRITE = new URL("../assets/icons.svg", import.meta.url).href;
 
+// $ finds the first matching element, $$ finds all of them as an array.
 export const $ = (selector, root = document) => root.querySelector(selector);
 export const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 
@@ -21,6 +23,7 @@ export function el(tag, props = {}, ...children) {
   return node;
 }
 
+/** Builds <svg><use href="icons.svg#name"></svg>, i.e. one icon from the sprite file. */
 export function icon(name, className = "icon") {
   const svg = document.createElementNS(SVG_NS, "svg");
   svg.setAttribute("class", className);
@@ -29,21 +32,4 @@ export function icon(name, className = "icon") {
   use.setAttribute("href", `${ICON_SPRITE}#${name}`);
   svg.append(use);
   return svg;
-}
-
-/** Scrolls to a section and moves focus there so keyboard users land in the right place. */
-export function goToSection(id) {
-  const target = document.getElementById(id);
-  if (!target) return;
-  if (!target.hasAttribute("tabindex")) target.setAttribute("tabindex", "-1");
-  target.scrollIntoView({ behavior: prefersReducedMotion() ? "auto" : "smooth", block: "start" });
-  target.focus({ preventScroll: true });
-  history.replaceState(null, "", id === "home" ? location.pathname : `#${id}`);
-}
-
-export function downloadResume(href) {
-  const link = el("a", { href, download: "" });
-  document.body.append(link);
-  link.click();
-  link.remove();
 }

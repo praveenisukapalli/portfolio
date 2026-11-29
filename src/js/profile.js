@@ -1,4 +1,4 @@
-// Single source of truth for content used by interactive features (terminal, flows).
+// Data for the JavaScript features (diagrams, typing effect, contact form, years of experience).
 // Static page copy lives in index.html so it renders without JavaScript and stays crawlable.
 
 const CAREER_START = new Date(2022, 5, 1); // Joined Infosys in June 2022
@@ -10,19 +10,9 @@ export function yearsOfExperience(now = new Date()) {
 }
 
 export const profile = {
-  name: "Praveen Isukapalli",
-  role: "Backend Engineer",
-  company: "Infosys",
   email: "praveen22801@gmail.com",
   // Formspree form endpoint (form ID from formspree.io)
   contactEndpoint: "https://formspree.io/f/xeagdpzq",
-  resume: "assets/Praveen_Isukapalli_Resume.pdf",
-  links: {
-    github: "https://github.com/praveenisukapalli",
-    linkedin: "https://in.linkedin.com/in/praveen-isukapalli",
-  },
-  summary:
-    "Backend Engineer at Infosys building scalable Node.js, GraphQL and AWS cloud-native systems for Toyota Motor North America: vehicle ordering, packaging and supply chain platforms.",
 };
 
 export const typingPhrases = [
@@ -33,62 +23,7 @@ export const typingPhrases = [
   "well-tested backends",
 ];
 
-export const sections = [
-  { id: "home", label: "Home", icon: "i-terminal" },
-  { id: "about", label: "About", icon: "i-user" },
-  { id: "systems", label: "Systems", icon: "i-layers" },
-  { id: "skills", label: "Skills", icon: "i-code" },
-  { id: "experience", label: "Experience", icon: "i-briefcase" },
-  { id: "projects", label: "Projects", icon: "i-rocket" },
-  { id: "achievements", label: "Achievements", icon: "i-trophy" },
-  { id: "contact", label: "Contact", icon: "i-mail" },
-];
-
-export const skills = {
-  Languages: ["JavaScript", "TypeScript", "Python", "SQL"],
-  Backend: ["Node.js", "Express.js", "REST APIs", "GraphQL", "Apollo GraphQL", "Microservices", "TypeORM"],
-  "AWS Cloud": ["Lambda", "ECS", "Step Functions", "S3", "API Gateway", "RDS", "EventBridge", "CloudWatch", "IAM", "Secrets Manager", "Parameter Store", "SNS", "SES"],
-  Databases: ["PostgreSQL", "MySQL", "MS SQL Server"],
-  "DevOps & Testing": ["Docker", "Jenkins", "CI/CD", "JFrog", "Mocha", "Chai"],
-  "Tools & AI": ["Git", "Postman", "pgAdmin", "VS Code", "GitHub Copilot", "Claude"],
-};
-
-export const experience = [
-  {
-    role: "Digital Specialist Engineer (L0 → L1)",
-    company: "Infosys Ltd.",
-    client: "Toyota Motor Sales, U.S.A., Inc.",
-    period: "Jun 2022 – Present",
-    highlights: [
-      "Serverless Express + Apollo GraphQL APIs on Lambda for the enterprise web application",
-      "Scheduled Lambda/ECS batches with Step Functions that cut manual intervention by 75%",
-      "Bulk CSV imports from S3 into PostgreSQL instead of row-by-row inserts",
-      "Mocha & Chai regression suites that raised test coverage to 85%",
-      "Promoted L0 → L1, won the Insta Raise Award twice and earned multiple client appreciations",
-    ],
-  },
-];
-
-export const projects = [
-  {
-    name: "HabitTwin",
-    blurb: "AI habit intelligence platform with forecasting and proactive alerts",
-    stack: "TypeScript · Node.js · Express",
-  },
-  {
-    name: "Roommate Recommender",
-    blurb: "ML roommate matching with Decision Trees and cosine similarity",
-    stack: "Python · Machine Learning",
-    url: "https://youtu.be/SyNRKl84N1o",
-  },
-  {
-    name: "This Portfolio",
-    blurb: "Dependency-free site with an interactive terminal and a small Node server",
-    stack: "HTML · CSS · JavaScript · Node.js",
-    url: "https://github.com/praveenisukapalli/portfolio",
-  },
-];
-
+// Systems section diagrams (drawn by flows.js): each flow is a tab, each node is one stage.
 export const flows = [
   {
     id: "web",

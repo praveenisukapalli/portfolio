@@ -28,6 +28,7 @@ export function initFlows() {
   );
   tabList.append(...tabs);
 
+  // Arrow, Home and End keys move between tabs.
   tabList.addEventListener("keydown", (event) => {
     const keys = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 };
     let next = null;
@@ -57,6 +58,7 @@ export function initFlows() {
     );
   }
 
+  // Redraws the caption, the pipeline of stages and the detail card for the active flow.
   function render() {
     const flow = flows[activeFlow];
 
@@ -109,6 +111,7 @@ export function initFlows() {
     render();
   }
 
+  // Only swaps the detail card, so the diagram doesn't animate again.
   function selectNode(index) {
     activeNode = index;
     const flow = flows[activeFlow];

@@ -1,3 +1,4 @@
+// Contact form: checks the fields, then sends the message to Formspree with fetch.
 import { $, el } from "./dom.js";
 import { profile } from "./profile.js";
 import { toast } from "./ui.js";
@@ -5,6 +6,7 @@ import { toast } from "./ui.js";
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const MESSAGE_MIN = 10;
 
+// Each rule returns an error message, or "" when the value is valid.
 const RULES = {
   name: (value) => (value.length > 0 ? "" : "Please enter your name."),
   email: (value) => (EMAIL_PATTERN.test(value) ? "" : "Please enter a valid email address."),
@@ -20,6 +22,7 @@ export function initContactForm() {
   const counter = $("#messageCount");
   const button = form.querySelector('button[type="submit"]');
   const buttonLabel = button.querySelector(".btn-label");
+  // Fields the user has already left once. Errors show only for these, not while typing the first time.
   const touched = new Set();
 
   const setStatus = (message, type = "") => {
@@ -51,6 +54,7 @@ export function initContactForm() {
   });
   fields.message.addEventListener("input", updateCounter);
 
+  // Disables the button and shows a spinner while the message is sending.
   const setLoading = (loading) => {
     button.disabled = loading;
     buttonLabel.textContent = loading ? "Sending…" : "Send message";

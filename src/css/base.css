@@ -150,7 +150,8 @@ section:focus {
   stroke-linejoin: round;
 }
 
-/* Only elements that JS will reveal start hidden, so no-JS visitors see everything. */
+/* Only elements that JS will reveal start hidden, so no-JS visitors see everything.
+   ui.js adds .is-visible when the element scrolls into view. */
 .js .reveal {
   opacity: 0;
   transform: translateY(24px);

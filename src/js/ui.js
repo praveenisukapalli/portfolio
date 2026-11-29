@@ -5,6 +5,7 @@ import { typingPhrases } from "./profile.js";
 // ---------- Toasts ----------
 const DEFAULT_DURATION = 3200;
 
+/** Shows a small message in #toastRegion that disappears after `duration` ms. */
 export function toast(message, { type = "success", duration = DEFAULT_DURATION } = {}) {
   const region = $("#toastRegion");
   if (!region) return;
@@ -35,6 +36,7 @@ async function copyText(text, label = "Copied to clipboard") {
   }
 }
 
+// Any button with data-copy="..." copies that text (used by the email copy button).
 export function initClipboard() {
   document.addEventListener("click", (event) => {
     const button = event.target.closest("[data-copy]");
@@ -43,11 +45,13 @@ export function initClipboard() {
 }
 
 // ---------- Theme ----------
+// The theme lives in <html data-theme="dark|light">; tokens.css swaps colours based on it.
+// The choice is saved in localStorage so theme-init.js can restore it on the next visit.
 const STORAGE_KEY = "theme";
 const THEME_COLORS = { dark: "#07090e", light: "#f7f8fc" };
 const root = document.documentElement;
 
-export const getTheme = () => (root.dataset.theme === "light" ? "light" : "dark");
+const getTheme = () => (root.dataset.theme === "light" ? "light" : "dark");
 
 function applyTheme(theme) {
   root.dataset.theme = theme;
@@ -60,7 +64,7 @@ function applyTheme(theme) {
  * Switches theme with a circular reveal from `origin` when the View Transitions API
  * is available, otherwise falls back to a short color crossfade.
  */
-export function setTheme(theme, origin) {
+function setTheme(theme, origin) {
   try {
     localStorage.setItem(STORAGE_KEY, theme);
   } catch {
@@ -105,6 +109,7 @@ export function initTheme() {
 // ---------- Navigation ----------
 const MOBILE_QUERY = window.matchMedia("(max-width: 960px)");
 
+// Navbar shadow, top progress bar and back-to-top button. Updates at most once per frame.
 function initScrollEffects() {
   const navbar = $("#navbar");
   const progress = $("#scrollProgress");
@@ -134,6 +139,7 @@ function initScrollEffects() {
   update();
 }
 
+// Hamburger menu on small screens. Closes on link click, Escape, outside click or resize.
 function initMobileMenu() {
   const toggle = $("#menuToggle");
   const menu = $("#navLinks");
@@ -165,6 +171,7 @@ function initMobileMenu() {
   });
 }
 
+// Highlights the nav link of the section currently in the middle of the screen.
 function initScrollSpy() {
   const links = $$(".nav-link");
   const sections = $$("main section[id]");
@@ -205,6 +212,7 @@ const DELETE_DELAY = 40;
 const HOLD_DELAY = 1900;
 const NEXT_DELAY = 350;
 
+// Types and deletes the phrases from profile.js in the hero headline (#typed).
 export function initTyping() {
   const target = $("#typed");
   if (!target || typingPhrases.length < 2) return;
@@ -246,6 +254,7 @@ export function initTyping() {
 // ---------- Scroll reveal & counters ----------
 const COUNT_DURATION = 1400;
 
+// Counts a number up from 0 to its data-count value, slowing down near the end.
 function animateCount(node) {
   const target = parseFloat(node.dataset.count);
   const decimals = parseInt(node.dataset.decimals || "0", 10);
@@ -261,6 +270,7 @@ function animateCount(node) {
   requestAnimationFrame(step);
 }
 
+// Adds .is-visible to .reveal elements as they scroll into view (base.css fades them in).
 export function initReveal() {
   const items = $$(".reveal");
 

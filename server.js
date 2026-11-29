@@ -1,3 +1,4 @@
+// Small static file server: `npm start` serves the src folder at http://localhost:3000.
 const http = require("node:http");
 const fs = require("node:fs");
 const path = require("node:path");
@@ -28,6 +29,8 @@ const MIME_TYPES = {
   ".woff2": "font/woff2",
 };
 
+// Sent with every response. The CSP only allows scripts and styles from this site (so no inline
+// scripts or styles), plus Google Fonts and Formspree for the contact form.
 const SECURITY_HEADERS = {
   "Content-Security-Policy": [
     "default-src 'self'",
@@ -100,6 +103,7 @@ async function serveFile(req, res, filePath, status = 200) {
   res.end(req.method === "HEAD" ? undefined : body);
 }
 
+// Maps the URL to a file inside src/ and blocks paths that try to escape it (e.g. /../server.js).
 async function serveStatic(req, res) {
   let pathname;
   try {

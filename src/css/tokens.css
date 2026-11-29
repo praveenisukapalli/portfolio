@@ -1,5 +1,6 @@
 /* ==========================================================================
    Design tokens: every color, font, radius and motion value lives here.
+   Other CSS files use them with var(--name), e.g. color: var(--heading).
    ========================================================================== */
 
 :root {
@@ -23,10 +24,7 @@
   --term-border: rgba(148, 163, 184, 0.16);
   --term-text: #c9d4e5;
   --term-muted: #6b7a93;
-  --term-key: #c4b5fd;
   --term-string: #86efac;
-  --term-number: #fbbf24;
-  --term-accent: #67e8f9;
 
   /* Layout */
   --container: 1200px;
@@ -47,6 +45,7 @@
   --transition: 0.3s var(--ease);
 }
 
+/* Theme colours. JS sets <html data-theme="dark|light">, and only the matching block applies. */
 [data-theme="dark"] {
   color-scheme: dark;
   --bg: #07090e;

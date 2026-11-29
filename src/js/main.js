@@ -1,6 +1,6 @@
+// Entry point: index.html loads this file as a module, and it starts every feature below.
 import { initTheme, initNavigation, initTyping, initReveal, initClipboard, initSpotlight } from "./ui.js";
 import { initFlows } from "./flows.js";
-import { initTerminal } from "./terminal.js";
 import { initContactForm } from "./contact.js";
 import { yearsOfExperience } from "./profile.js";
 
@@ -20,7 +20,6 @@ const features = [
   initTyping,
   initFlows,
   initReveal,
-  initTerminal,
   initContactForm,
   initClipboard,
   initSpotlight,

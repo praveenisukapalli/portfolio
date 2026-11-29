@@ -3,22 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Praveen Isukapalli | Backend Engineer</title>
-  <meta name="description" content="Praveen Isukapalli is a Backend Engineer at Infosys building scalable Node.js, GraphQL and AWS serverless systems for Toyota Motor North America since 2022." />
+  <title>Praveen Isukapalli | Backend Developer</title>
+  <meta name="description" content="Praveen Isukapalli is a Backend Developer at Infosys building scalable Node.js, GraphQL and AWS serverless systems for Toyota Motor North America since 2022." />
   <meta name="author" content="Praveen Isukapalli" />
   <meta name="color-scheme" content="dark light" />
   <meta name="theme-color" content="#07090e" />
 
+  <!-- Preview shown when the link is shared on LinkedIn, WhatsApp, etc. -->
   <meta property="og:type" content="profile" />
-  <meta property="og:title" content="Praveen Isukapalli | Backend Engineer" />
-  <meta property="og:description" content="Backend Engineer building scalable Node.js, GraphQL and AWS cloud-native systems." />
-  <meta name="twitter:card" content="summary" />
+  <meta property="og:title" content="Praveen Isukapalli | Backend Developer" />
+  <meta property="og:description" content="Backend Developer building scalable Node.js, GraphQL and AWS cloud-native systems." />
+  <!-- Absolute URL so previews work on any host; it goes live once this file is pushed to GitHub -->
+  <meta property="og:image" content="https://raw.githubusercontent.com/praveenisukapalli/portfolio/main/src/assets/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Praveen Isukapalli, Backend Developer" />
+  <meta name="twitter:card" content="summary_large_image" />
 
   <link rel="icon" href="assets/avatar.webp" type="image/webp" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" />
 
+  <!-- Order matters: tokens (variables) first, then base, layout, components and sections -->
   <link rel="stylesheet" href="css/tokens.css" />
   <link rel="stylesheet" href="css/base.css" />
   <link rel="stylesheet" href="css/layout.css" />
@@ -27,20 +34,22 @@
 
   <!-- Runs before paint so the saved theme never flashes -->
   <script src="js/theme-init.js"></script>
+  <!-- Starts all interactive features; modules wait until the HTML is loaded -->
   <script type="module" src="js/main.js"></script>
 
+  <!-- Structured data that helps Google understand who this page is about -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Praveen Isukapalli",
-      "jobTitle": "Backend Engineer",
+      "jobTitle": "Backend Developer",
       "worksFor": { "@type": "Organization", "name": "Infosys" },
       "address": { "@type": "PostalAddress", "addressLocality": "Hyderabad", "addressCountry": "IN" },
       "alumniOf": { "@type": "CollegeOrUniversity", "name": "Vel Tech University" },
       "email": "mailto:praveen22801@gmail.com",
       "knowsAbout": ["Node.js", "TypeScript", "GraphQL", "PostgreSQL", "AWS Lambda", "Amazon ECS", "REST APIs", "Microservices"],
-      "sameAs": ["https://github.com/praveenisukapalli", "https://in.linkedin.com/in/praveen-isukapalli"]
+      "sameAs": ["https://github.com/praveenisukapalli", "https://in.linkedin.com/in/praveen-isukapalli", "https://www.instagram.com/praveen.isukapalli/"]
     }
   </script>
 </head>
@@ -48,6 +57,7 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
+  <!-- Decorative background grid and glows behind the whole page -->
   <div class="backdrop" aria-hidden="true">
     <div class="backdrop-grid"></div>
     <div class="backdrop-orb one"></div>
@@ -59,11 +69,10 @@
     <nav class="container nav-inner" aria-label="Primary">
       <a href="#home" class="logo" aria-label="Praveen Isukapalli, back to top">
         <img class="logo-avatar" src="assets/avatar.webp" alt="" width="40" height="40" />
-        <span class="logo-text">Praveen Isukapalli<small>backend engineer</small></span>
+        <span class="logo-text">Praveen Isukapalli<small>backend developer</small></span>
       </a>
 
       <ul class="nav-links" id="navLinks">
-        <li><a href="#about" class="nav-link">About</a></li>
         <li><a href="#systems" class="nav-link">Systems</a></li>
         <li><a href="#skills" class="nav-link">Skills</a></li>
         <li><a href="#experience" class="nav-link">Experience</a></li>
@@ -93,27 +102,22 @@
     <section class="hero" id="home">
       <div class="container hero-grid">
         <div class="hero-content">
-          <a class="status-pill" href="#contact">
-            <span class="pulse" aria-hidden="true"></span>
-            Open to new opportunities
-            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-arrow-right" /></svg>
-          </a>
-
           <h1 class="hero-title">
             <span class="hero-hello">Hi, I'm</span>
             <span class="gradient-text">Praveen Isukapalli</span>
           </h1>
 
           <p class="hero-role">
-            Backend Engineer building
+            Backend Developer building
             <span class="sr-only">scalable APIs, GraphQL services and serverless workflows on AWS.</span>
             <span aria-hidden="true"><span class="typed" id="typed">scalable APIs</span><span class="caret"></span></span>
           </p>
 
           <p class="hero-text">
-            Backend Engineer at <strong>Infosys</strong> with <strong><span data-years>4.5</span>+ years</strong> of experience designing
+            With <strong><span data-years>4.5</span>+ years</strong> at <strong>Infosys</strong>, I design and build
             scalable Node.js, GraphQL and AWS cloud-native systems for <strong>Toyota Motor North America</strong>,
-            supporting high-volume vehicle ordering, packaging and supply chain platforms.
+            powering high-volume vehicle ordering, packaging and supply chain platforms, from the web application
+            backend to the automated batch processes behind it.
           </p>
 
           <div class="hero-cta">
@@ -135,6 +139,9 @@
               <a class="icon-btn" href="https://in.linkedin.com/in/praveen-isukapalli" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
                 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-linkedin" /></svg>
               </a>
+              <a class="icon-btn" href="https://www.instagram.com/praveen.isukapalli/" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-instagram" /></svg>
+              </a>
               <a class="icon-btn" href="mailto:praveen22801@gmail.com" aria-label="Send an email">
                 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-mail" /></svg>
               </a>
@@ -143,13 +150,16 @@
         </div>
 
         <figure class="hero-photo">
-          <div class="hero-photo-frame">
-            <img src="assets/profile.webp" alt="Praveen Isukapalli" width="900" height="1058" fetchpriority="high" decoding="async" />
-          </div>
+          <img src="assets/profile.webp" alt="Praveen Isukapalli" width="900" height="1058" fetchpriority="high" decoding="async" />
+          <!-- Floating badges around the photo; positions are set in sections.css (.note-company, .note-location, .note-cs) -->
+          <span class="photo-note note-company"><span class="note-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-building" /></svg></span>Infosys</span>
+          <span class="photo-note note-location"><span class="note-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-map-pin" /></svg></span>Hyderabad, India</span>
+          <span class="photo-note note-cs"><span class="note-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-graduation" /></svg></span>Computer Science</span>
         </figure>
       </div>
 
       <div class="container">
+        <!-- Numbers count up when scrolled into view (data-count, see ui.js) -->
         <ul class="metrics reveal" aria-label="Career highlights">
           <li class="metric">
             <div class="metric-value"><span data-count="4.5" data-decimals="1" data-years>4.5</span><span class="suffix gradient-text">+</span></div>
@@ -160,98 +170,18 @@
             <p class="metric-label">Less manual work via AWS automation</p>
           </li>
           <li class="metric">
-            <div class="metric-value"><span data-count="85">85</span><span class="suffix gradient-text">%</span></div>
-            <p class="metric-label">Test coverage with Mocha &amp; Chai</p>
+            <div class="metric-value"><span data-count="30">30</span><span class="suffix gradient-text">+</span></div>
+            <p class="metric-label">Lambda &amp; ECS batch processes built</p>
           </li>
           <li class="metric">
             <div class="metric-value"><span data-count="2">2</span><span class="suffix gradient-text">&times;</span></div>
             <p class="metric-label">Insta Raise Award winner</p>
           </li>
+          <li class="metric">
+            <div class="metric-value is-text">Commendable</div>
+            <p class="metric-label">Performance rating at Infosys</p>
+          </li>
         </ul>
-      </div>
-    </section>
-
-    <!-- ============ ABOUT ============ -->
-    <section class="section" id="about">
-      <div class="container">
-        <header class="section-head reveal">
-          <p class="eyebrow">01 · About</p>
-          <h2 class="section-title">Engineering the part users never see</h2>
-        </header>
-
-        <div class="about-grid">
-          <div class="reveal">
-            <div class="about-text">
-              <p>
-                I am a Backend Engineer at <strong>Infosys</strong>, building enterprise systems for
-                <strong>Toyota Motor North America</strong> since 2022. My work spans vehicle ordering, packaging and
-                supply chain platforms that process high-volume business transactions.
-              </p>
-              <p>
-                I work mostly with <strong>Node.js, TypeScript, GraphQL, PostgreSQL and AWS</strong>. I design REST and
-                GraphQL APIs, build event-driven and scheduled workflows with Lambda, ECS and EventBridge, and make sure
-                every release ships with solid automated tests.
-              </p>
-              <p>
-                I was promoted from DSE L0 to L1 for technical ownership and delivery quality. I also use AI-assisted
-                tools like GitHub Copilot and Claude to ship faster without cutting corners on code quality.
-              </p>
-            </div>
-
-            <ul class="principles">
-              <li class="principle card spotlight">
-                <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-shield" /></svg></span>
-                <h3>Reliable by default</h3>
-                <p>Structured backend design and optimized data handling for business-critical flows.</p>
-              </li>
-              <li class="principle card spotlight">
-                <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-zap" /></svg></span>
-                <h3>Automate the toil</h3>
-                <p>Event-driven and scheduled AWS workflows replace repetitive manual work.</p>
-              </li>
-              <li class="principle card spotlight">
-                <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check-circle" /></svg></span>
-                <h3>Ship with confidence</h3>
-                <p>Functional and regression suites, code reviews and performance tuning on every release.</p>
-              </li>
-            </ul>
-          </div>
-
-          <div class="terminal reveal" id="terminal">
-            <div class="terminal-bar">
-              <div class="terminal-dots" aria-hidden="true"><span></span><span></span><span></span></div>
-              <span class="terminal-title">praveen@portfolio: ~</span>
-              <span class="terminal-badge">interactive</span>
-            </div>
-            <div class="terminal-body" id="terminalOutput" role="log" aria-live="polite" aria-label="Terminal output" tabindex="0">
-              <div class="term-line"><span class="term-prompt">❯</span> <span class="term-cmd">whoami</span></div>
-              <div class="term-line">Praveen Isukapalli · Backend Engineer @ Infosys</div>
-              <div class="term-line"><span class="term-prompt">❯</span> <span class="term-cmd">cat profile.json</span></div>
-<pre class="term-block">{
-  <span class="term-key">"role"</span>: <span class="term-string">"Backend Engineer"</span>,
-  <span class="term-key">"client"</span>: <span class="term-string">"Toyota Motor North America"</span>,
-  <span class="term-key">"experience"</span>: <span class="term-number" data-years>4.5</span>,
-  <span class="term-key">"stack"</span>: [<span class="term-string">"Node.js"</span>, <span class="term-string">"TypeScript"</span>, <span class="term-string">"GraphQL"</span>,
-            <span class="term-string">"PostgreSQL"</span>, <span class="term-string">"AWS"</span>],
-  <span class="term-key">"location"</span>: <span class="term-string">"Hyderabad, India"</span>,
-  <span class="term-key">"openToWork"</span>: <span class="term-number">true</span>
-}</pre>
-              <div class="term-line term-muted">Type <span class="term-accent">help</span> and press Enter, or tap a command below.</div>
-            </div>
-            <form class="terminal-input" id="terminalForm" autocomplete="off">
-              <label class="sr-only" for="terminalInput">Terminal command</label>
-              <span class="term-prompt" aria-hidden="true">❯</span>
-              <input id="terminalInput" type="text" spellcheck="false" autocapitalize="off" placeholder="try: help" maxlength="80" />
-            </form>
-            <div class="terminal-chips" aria-label="Suggested commands">
-              <button type="button" data-command="skills">skills</button>
-              <button type="button" data-command="experience">experience</button>
-              <button type="button" data-command="projects">projects</button>
-              <button type="button" data-command="contact">contact</button>
-              <button type="button" data-command="sudo hire praveen">sudo hire praveen</button>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
 
@@ -259,7 +189,7 @@
     <section class="section" id="systems">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow">02 · Systems</p>
+          <p class="eyebrow">01 · Systems</p>
           <h2 class="section-title">How I build backend systems</h2>
           <p class="section-sub">
             Three patterns I work with every day. Pick a flow, then select any stage to see what happens there and
@@ -267,6 +197,7 @@
           </p>
         </header>
 
+        <!-- Empty on purpose: flows.js builds the tabs and diagram from the data in profile.js -->
         <div class="flows reveal" id="flows">
           <div class="flow-tabs" role="tablist" aria-label="System flows"></div>
           <div class="flow-stage card" role="tabpanel" id="flowPanel"></div>
@@ -286,7 +217,7 @@
     <section class="section" id="skills">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow">03 · Skills</p>
+          <p class="eyebrow">02 · Skills</p>
           <h2 class="section-title">The toolkit behind the work</h2>
           <p class="section-sub">Tools I use in production, grouped by where they sit in the stack.</p>
         </header>
@@ -374,7 +305,7 @@
     <section class="section" id="experience">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow">04 · Experience</p>
+          <p class="eyebrow">03 · Experience</p>
           <h2 class="section-title">Where I've made an impact</h2>
         </header>
 
@@ -446,9 +377,9 @@
     <section class="section" id="projects">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow">05 · Projects</p>
+          <p class="eyebrow">04 · Projects</p>
           <h2 class="section-title">Things I've built</h2>
-          <p class="section-sub">Side projects where I explore AI, machine learning and clean product engineering.</p>
+          <p class="section-sub">Side projects in AI, machine learning and web development.</p>
         </header>
 
         <div class="projects">
@@ -541,27 +472,37 @@
 
           <article class="project card spotlight reveal">
             <div class="project-visual" aria-hidden="true">
-              <div class="mock">
-                <div class="mock-head">portfolio/ <small>0 dependencies</small></div>
-<pre class="tree"><span class="dir">portfolio/</span>
-├─ server.js     <span class="note"># static server</span>
-└─ <span class="dir">src/</span>
-   ├─ index.html
-   ├─ <span class="dir">css/</span>        <span class="note"># 5 layers</span>
-   ├─ <span class="dir">js/</span>         <span class="note"># ES modules</span>
-   └─ <span class="dir">assets/</span>     <span class="note"># icons, resume</span></pre>
+              <div class="mock browser">
+                <div class="browser-bar">
+                  <div class="terminal-dots"><span></span><span></span><span></span></div>
+                  <span class="browser-url">Praveen Isukapalli | Backend Developer</span>
+                </div>
+                <div class="mini-site">
+                  <div class="mini-nav"><img src="assets/avatar.webp" alt="" width="18" height="18" loading="lazy" /><span><i></i><i></i><i></i><i></i></span></div>
+                  <div class="mini-hero">
+                    <div>
+                      <i class="mini-line is-sm"></i>
+                      <p class="mini-name gradient-text">Praveen Isukapalli</p>
+                      <i class="mini-line"></i>
+                      <i class="mini-line is-short"></i>
+                      <span class="mini-btns"><i></i><i></i></span>
+                    </div>
+                    <img class="mini-photo" src="assets/profile.webp" alt="" width="900" height="1058" loading="lazy" />
+                  </div>
+                  <div class="mini-metrics"><i></i><i></i><i></i><i></i></div>
+                </div>
               </div>
             </div>
             <div class="project-body">
-              <p class="project-kicker">Web · Open source</p>
+              <p class="project-kicker">Web · Personal project</p>
               <h3>This Portfolio</h3>
-              <p>A fast, dependency-free portfolio built from scratch with vanilla HTML, CSS and JavaScript modules, served by a tiny Node.js server.</p>
+              <p>A fast portfolio built from scratch with vanilla HTML, CSS and JavaScript modules.</p>
               <ul class="check-list">
-                <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check" /></svg>Interactive terminal and animated system diagrams with no frameworks.</li>
-                <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check" /></svg>Server with gzip, ETag caching and a strict CSP, plus a validated contact form delivered through Formspree.</li>
+                <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check" /></svg>Animated system diagrams and scroll effects built with plain JavaScript, no frameworks.</li>
+                <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check" /></svg>Validated contact form delivered through Formspree.</li>
               </ul>
               <ul class="tag-list" aria-label="Technologies used">
-                <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li>
+                <li>HTML</li><li>CSS</li><li>JavaScript</li>
               </ul>
               <div class="project-links">
                 <a class="btn btn-ghost btn-sm" href="https://github.com/praveenisukapalli/portfolio" target="_blank" rel="noopener noreferrer">
@@ -586,7 +527,7 @@
     <section class="section" id="achievements">
       <div class="container">
         <header class="section-head reveal">
-          <p class="eyebrow">06 · Achievements</p>
+          <p class="eyebrow">05 · Achievements</p>
           <h2 class="section-title">Awards, certifications &amp; education</h2>
         </header>
 
@@ -659,33 +600,39 @@
         <div class="contact-panel card reveal">
           <div class="contact-intro">
             <header class="section-head">
-              <p class="eyebrow">07 · Contact</p>
+              <p class="eyebrow">06 · Contact</p>
               <h2 class="section-title">Let's build something reliable together</h2>
-              <p class="section-sub">Hiring for a backend role, or have a project in mind? My inbox is always open.</p>
+              <p class="section-sub">Have a question, an idea or a project in mind? My inbox is always open.</p>
             </header>
 
-            <div class="contact-links">
-              <div class="contact-row">
+            <ul class="contact-list">
+              <li class="contact-item">
                 <a class="contact-link" href="mailto:praveen22801@gmail.com">
-                  <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-mail" /></svg>
-                  <span><small>email</small>praveen22801@gmail.com</span>
+                  <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-mail" /></svg></span>
+                  <span><small>Email</small>praveen22801@gmail.com</span>
                 </a>
-                <button class="icon-btn" type="button" data-copy="praveen22801@gmail.com" aria-label="Copy email address">
+                <button class="icon-btn" type="button" data-copy="praveen22801@gmail.com" aria-label="Copy email address" title="Copy email">
                   <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-copy" /></svg>
                 </button>
-              </div>
-              <a class="contact-link" href="https://in.linkedin.com/in/praveen-isukapalli" target="_blank" rel="noopener noreferrer">
+              </li>
+              <li class="contact-item">
+                <a class="contact-link" href="tel:+919553896126">
+                  <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-phone" /></svg></span>
+                  <span><small>Phone</small>+91 95538 96126</span>
+                </a>
+              </li>
+            </ul>
+
+            <div class="socials contact-socials">
+              <a class="icon-btn" href="https://in.linkedin.com/in/praveen-isukapalli" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" title="LinkedIn">
                 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-linkedin" /></svg>
-                <span><small>linkedin</small>in/praveen-isukapalli</span>
               </a>
-              <a class="contact-link" href="https://github.com/praveenisukapalli" target="_blank" rel="noopener noreferrer">
+              <a class="icon-btn" href="https://github.com/praveenisukapalli" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" title="GitHub">
                 <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-github" /></svg>
-                <span><small>github</small>praveenisukapalli</span>
               </a>
-              <div class="contact-link">
-                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-map-pin" /></svg>
-                <span><small>location</small>Hyderabad, India</span>
-              </div>
+              <a class="icon-btn" href="https://www.instagram.com/praveen.isukapalli/" target="_blank" rel="noopener noreferrer" aria-label="Instagram profile" title="Instagram">
+                <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-instagram" /></svg>
+              </a>
             </div>
           </div>
 
@@ -704,7 +651,7 @@
             </div>
             <div class="field">
               <label for="message">Message</label>
-              <textarea id="message" name="message" rows="6" minlength="10" maxlength="2000" required placeholder="Tell me about the role or project..." aria-describedby="messageError messageCount"></textarea>
+              <textarea id="message" name="message" rows="6" minlength="10" maxlength="2000" required placeholder="Write your message..." aria-describedby="messageError messageCount"></textarea>
               <span class="field-meta">
                 <span class="field-error" id="messageError"></span>
                 <span id="messageCount">0 / 2000</span>
@@ -726,38 +673,23 @@
   <!-- ============ FOOTER ============ -->
   <footer class="footer">
     <div class="container">
-      <div class="footer-top">
+      <div class="footer-inner">
         <div class="footer-brand">
           <a href="#home" class="logo">
             <img class="logo-avatar" src="assets/avatar.webp" alt="" width="40" height="40" />
-            <span class="logo-text">Praveen Isukapalli<small>backend engineer</small></span>
+            <span class="logo-text">Praveen Isukapalli<small>backend developer</small></span>
           </a>
-          <p>Building reliable APIs, serverless automation and data workflows that teams can depend on.</p>
         </div>
         <nav class="footer-nav" aria-label="Footer">
-          <a href="#about">About</a>
-          <a href="#projects">Projects</a>
           <a href="#systems">Systems</a>
-          <a href="#achievements">Awards</a>
           <a href="#skills">Skills</a>
-          <a href="#contact">Contact</a>
           <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#achievements">Awards</a>
+          <a href="#contact">Contact</a>
           <a href="assets/Praveen_Isukapalli_Resume.pdf" download>Resume</a>
         </nav>
-        <div class="socials">
-          <a class="icon-btn" href="https://github.com/praveenisukapalli" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
-            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-github" /></svg>
-          </a>
-          <a class="icon-btn" href="https://in.linkedin.com/in/praveen-isukapalli" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
-            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-linkedin" /></svg>
-          </a>
-          <a class="icon-btn" href="mailto:praveen22801@gmail.com" aria-label="Send an email">
-            <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-mail" /></svg>
-          </a>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; <span id="year">2026</span> Praveen Isukapalli. Built from scratch with HTML, CSS &amp; vanilla JS.</p>
+        <p class="footer-meta">&copy; <span id="year">2026</span> Praveen Isukapalli.<br />Built from scratch with HTML, CSS &amp; vanilla JS.</p>
       </div>
     </div>
   </footer>
@@ -766,6 +698,7 @@
     <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-arrow-up" /></svg>
   </a>
 
+  <!-- Messages from toast() in ui.js appear here (e.g. "Email copied to clipboard") -->
   <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
 </body>
 </html>
