@@ -20,7 +20,7 @@
   <meta property="og:image:alt" content="Praveen Isukapalli, Backend Developer" />
   <meta name="twitter:card" content="summary_large_image" />
 
-  <link rel="icon" href="assets/avatar.webp" type="image/webp" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" />
@@ -68,7 +68,7 @@
   <header class="navbar" id="navbar">
     <nav class="container nav-inner" aria-label="Primary">
       <a href="#home" class="logo" aria-label="Praveen Isukapalli, back to top">
-        <img class="logo-avatar" src="assets/avatar.webp" alt="" width="40" height="40" />
+        <span class="logo-mark" aria-hidden="true">PI</span>
         <span class="logo-text">Praveen Isukapalli<small>backend developer</small></span>
       </a>
 
@@ -223,18 +223,33 @@
         </header>
 
         <div class="bento">
-          <article class="bento-card card spotlight span-7 tone-violet reveal">
+          <article class="bento-card card spotlight span-3 tone-blue reveal">
             <div class="bento-head">
-              <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-sparkles" /></svg></span>
-              <div><h3>Daily drivers</h3><p>The core stack I reach for first</p></div>
+              <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-code" /></svg></span>
+              <div><h3>Languages</h3><p>What I write in</p></div>
             </div>
-            <ul class="core-grid">
-              <li class="core-item"><span class="core-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-server" /></svg></span><span><strong>Node.js</strong><small>Services &amp; batch jobs</small></span></li>
-              <li class="core-item"><span class="core-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-code" /></svg></span><span><strong>TypeScript</strong><small>Type-safe APIs</small></span></li>
-              <li class="core-item"><span class="core-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-layers" /></svg></span><span><strong>Apollo GraphQL</strong><small>Modern data access</small></span></li>
-              <li class="core-item"><span class="core-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-database" /></svg></span><span><strong>PostgreSQL</strong><small>RDS, TypeORM &amp; bulk loads</small></span></li>
-              <li class="core-item"><span class="core-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-cloud" /></svg></span><span><strong>AWS</strong><small>Lambda, ECS &amp; Step Functions</small></span></li>
-              <li class="core-item"><span class="core-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check-circle" /></svg></span><span><strong>Mocha &amp; Chai</strong><small>Regression safety net</small></span></li>
+            <ul class="chip-list">
+              <li>JavaScript</li><li>TypeScript</li><li>Python</li><li>SQL</li>
+            </ul>
+          </article>
+
+          <article class="bento-card card spotlight span-6 tone-green reveal">
+            <div class="bento-head">
+              <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-server" /></svg></span>
+              <div><h3>Backend</h3><p>APIs &amp; services</p></div>
+            </div>
+            <ul class="chip-list">
+              <li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>GraphQL</li><li>Apollo GraphQL</li><li>Microservices</li><li>TypeORM</li>
+            </ul>
+          </article>
+
+          <article class="bento-card card spotlight span-3 tone-cyan reveal">
+            <div class="bento-head">
+              <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-database" /></svg></span>
+              <div><h3>Databases</h3><p>Relational data</p></div>
+            </div>
+            <ul class="chip-list">
+              <li>PostgreSQL</li><li>MySQL</li><li>MS SQL Server</li>
             </ul>
           </article>
 
@@ -248,37 +263,7 @@
             </ul>
           </article>
 
-          <article class="bento-card card spotlight span-4 tone-green reveal">
-            <div class="bento-head">
-              <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-server" /></svg></span>
-              <div><h3>Backend</h3><p>APIs &amp; services</p></div>
-            </div>
-            <ul class="chip-list">
-              <li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>GraphQL</li><li>Apollo GraphQL</li><li>Microservices</li><li>TypeORM</li>
-            </ul>
-          </article>
-
-          <article class="bento-card card spotlight span-4 tone-blue reveal">
-            <div class="bento-head">
-              <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-code" /></svg></span>
-              <div><h3>Languages</h3><p>What I write in</p></div>
-            </div>
-            <ul class="chip-list">
-              <li>JavaScript</li><li>TypeScript</li><li>Python</li><li>SQL</li>
-            </ul>
-          </article>
-
-          <article class="bento-card card spotlight span-4 tone-cyan reveal">
-            <div class="bento-head">
-              <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-database" /></svg></span>
-              <div><h3>Databases</h3><p>Relational data</p></div>
-            </div>
-            <ul class="chip-list">
-              <li>PostgreSQL</li><li>MySQL</li><li>MS SQL Server</li>
-            </ul>
-          </article>
-
-          <article class="bento-card card spotlight span-6 tone-pink reveal">
+          <article class="bento-card card spotlight span-3 tone-pink reveal">
             <div class="bento-head">
               <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-box" /></svg></span>
               <div><h3>DevOps &amp; Testing</h3><p>Build, verify, ship</p></div>
@@ -288,7 +273,7 @@
             </ul>
           </article>
 
-          <article class="bento-card card spotlight span-6 tone-indigo reveal">
+          <article class="bento-card card spotlight span-4 tone-indigo reveal">
             <div class="bento-head">
               <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-terminal" /></svg></span>
               <div><h3>Tools &amp; AI</h3><p>Everyday workflow</p></div>
@@ -478,7 +463,7 @@
                   <span class="browser-url">Praveen Isukapalli | Backend Developer</span>
                 </div>
                 <div class="mini-site">
-                  <div class="mini-nav"><img src="assets/avatar.webp" alt="" width="18" height="18" loading="lazy" /><span><i></i><i></i><i></i><i></i></span></div>
+                  <div class="mini-nav"><b class="mini-logo">PI</b><span><i></i><i></i><i></i><i></i></span></div>
                   <div class="mini-hero">
                     <div>
                       <i class="mini-line is-sm"></i>
@@ -528,68 +513,66 @@
       <div class="container">
         <header class="section-head reveal">
           <p class="eyebrow">05 · Achievements</p>
-          <h2 class="section-title">Awards, certifications &amp; education</h2>
+          <h2 class="section-title">Education, awards &amp; certifications</h2>
         </header>
 
         <div class="achieve-grid">
-          <div class="reveal">
-            <div class="block">
-              <h3 class="sub-title"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-trophy" /></svg> Awards</h3>
-              <ul class="awards">
-                <li class="award is-featured card">
-                  <span class="award-multiplier gradient-text">2&times;</span>
-                  <div>
-                    <h4>Insta Raise Award</h4>
-                    <p>Consecutive quarterly awards at Infosys for outstanding project delivery, technical ownership and business-critical enhancements.</p>
-                  </div>
-                </li>
-                <li class="award is-featured card">
-                  <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-sparkles" /></svg></span>
-                  <div>
-                    <h4>Multiple client appreciations</h4>
-                    <p>Recognized by Toyota for automating daily business flows, which replaced costly external processing and saved the client significant costs.</p>
-                  </div>
-                </li>
-                <li class="award card spotlight">
-                  <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-award" /></svg></span>
-                  <div><h4>AMCAT &ndash; 3rd Rank</h4><p>Vel Tech University</p></div>
-                </li>
-                <li class="award card spotlight">
-                  <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-star" /></svg></span>
-                  <div><h4>2nd Prize &ndash; Tantraz</h4><p>Vel Tech University</p></div>
-                </li>
-              </ul>
-            </div>
-
-            <div class="block">
-              <h3 class="sub-title"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-badge" /></svg> Certifications</h3>
-              <ul class="certs">
-                <li class="cert card spotlight is-wide"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-cloud" /></svg><div><strong>Cloud Professional Skill Tag</strong><small>Infosys</small></div></li>
-                <li class="cert card spotlight"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-badge" /></svg><div><strong>Certified Node Developer</strong><small>Infosys</small></div></li>
-                <li class="cert card spotlight"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-badge" /></svg><div><strong>Certified Applied Generative AI Professional</strong><small>Infosys</small></div></li>
-                <li class="cert card spotlight"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-badge" /></svg><div><strong>Global Agile Developer Certification</strong><small>Infosys</small></div></li>
-                <li class="cert card spotlight"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-badge" /></svg><div><strong>Certified Microsoft SQL Server Developer</strong><small>Infosys</small></div></li>
-              </ul>
-            </div>
-          </div>
-
           <div class="block reveal">
             <h3 class="sub-title"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-graduation" /></svg> Education</h3>
             <ol class="edu">
               <li class="edu-item card">
-                <div class="edu-top"><h4>B.Tech, Computer Science &amp; Engineering</h4><span class="pill">CGPA 9.17</span></div>
-                <p>Vel Tech University, Chennai &middot; 2022</p>
+                <div><span class="edu-year">2022</span><h4>B.Tech, Computer Science &amp; Engineering</h4><p>Vel Tech University, Chennai</p></div>
+                <div class="edu-grade"><strong class="gradient-text">9.17</strong><small>CGPA / 10</small></div>
               </li>
               <li class="edu-item card">
-                <div class="edu-top"><h4>Intermediate (MPC)</h4><span class="pill">95.5%</span></div>
-                <p>Narayana Junior College, Andhra Pradesh &middot; 2018</p>
+                <div><span class="edu-year">2018</span><h4>Intermediate (MPC)</h4><p>Narayana Junior College, Andhra Pradesh</p></div>
+                <div class="edu-grade"><strong class="gradient-text">95.5%</strong><small>Marks</small></div>
               </li>
               <li class="edu-item card">
-                <div class="edu-top"><h4>Secondary School Certificate</h4><span class="pill">CGPA 9.5</span></div>
-                <p>Bhashyam English Medium High School &middot; 2016</p>
+                <div><span class="edu-year">2016</span><h4>Secondary School Certificate</h4><p>Bhashyam English Medium High School</p></div>
+                <div class="edu-grade"><strong class="gradient-text">9.5</strong><small>CGPA / 10</small></div>
               </li>
             </ol>
           </div>
+
+          <div class="block reveal">
+            <h3 class="sub-title"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-trophy" /></svg> Awards</h3>
+            <ul class="awards">
+              <li class="award is-featured card">
+                <span class="award-multiplier gradient-text">2&times;</span>
+                <div>
+                  <h4>Insta Raise Award</h4>
+                  <p>Consecutive quarterly awards at Infosys for outstanding project delivery, technical ownership and business-critical enhancements.</p>
+                </div>
+              </li>
+              <li class="award is-featured card">
+                <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-sparkles" /></svg></span>
+                <div>
+                  <h4>Multiple client appreciations</h4>
+                  <p>Recognized by Toyota for automating daily business flows, which replaced costly external processing and saved the client significant costs.</p>
+                </div>
+              </li>
+              <li class="award card spotlight">
+                <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-award" /></svg></span>
+                <div><h4>AMCAT &ndash; 3rd Rank</h4><p>Vel Tech University</p></div>
+              </li>
+              <li class="award card spotlight">
+                <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-star" /></svg></span>
+                <div><h4>2nd Prize &ndash; Tantraz</h4><p>Vel Tech University</p></div>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="block achieve-certs reveal">
+          <h3 class="sub-title"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-badge" /></svg> Certifications</h3>
+          <ul class="certs">
+            <li class="cert card spotlight"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-cloud" /></svg><div><strong>Cloud Professional Skill Tag</strong><small>Infosys</small></div></li>
+            <li class="cert card spotlight"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-badge" /></svg><div><strong>Certified Node Developer</strong><small>Infosys</small></div></li>
+            <li class="cert card spotlight"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-badge" /></svg><div><strong>Certified Applied Generative AI Professional</strong><small>Infosys</small></div></li>
+            <li class="cert card spotlight"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-badge" /></svg><div><strong>Global Agile Developer Certification</strong><small>Infosys</small></div></li>
+            <li class="cert card spotlight"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-badge" /></svg><div><strong>Certified Microsoft SQL Server Developer</strong><small>Infosys</small></div></li>
+          </ul>
         </div>
       </div>
     </section>
@@ -676,7 +659,7 @@
       <div class="footer-inner">
         <div class="footer-brand">
           <a href="#home" class="logo">
-            <img class="logo-avatar" src="assets/avatar.webp" alt="" width="40" height="40" />
+            <span class="logo-mark" aria-hidden="true">PI</span>
             <span class="logo-text">Praveen Isukapalli<small>backend developer</small></span>
           </a>
         </div>

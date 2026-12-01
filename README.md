@@ -16,7 +16,7 @@ npm start      # http://localhost:3000 (set PORT to change it)
 - Scroll progress bar, scroll-spy navigation, reveal animations, animated counters and cursor spotlight cards.
 - Contact form with inline validation, a character counter, toasts and a honeypot. It sends messages to your email through [Formspree](https://formspree.io) (set the form ID in `contactEndpoint` in `src/js/profile.js`).
 - Accessibility: skip link, focus-visible styles, ARIA tabs/listbox/dialog patterns, `prefers-reduced-motion` support, and a page that stays fully readable without JavaScript.
-- SEO: meta/Open Graph tags with a 1200×630 share image (`assets/og-image.jpg`), JSON-LD `Person` schema and `robots.txt`. The browser-tab icon is `assets/avatar.webp`. The share image is referenced by its raw GitHub URL so link previews work on any host; switch it to your own domain once you have one.
+- SEO: meta/Open Graph tags with a 1200×630 share image (`assets/og-image.jpg`), JSON-LD `Person` schema and `robots.txt`. The browser-tab icon is the "PI" monogram in `assets/favicon.svg`. The share image is referenced by its raw GitHub URL so link previews work on any host; switch it to your own domain once you have one.
 
 ## Project structure
 
@@ -31,7 +31,7 @@ portfolio/
 │   ├── assets/
 │   │   ├── icons.svg                       # SVG sprite, used via <use href="assets/icons.svg#i-name">
 │   │   ├── profile.webp                    # Hero portrait (optimized from the original PNG)
-│   │   ├── avatar.webp                     # Navbar logo (face crop of profile.webp)
+│   │   ├── favicon.svg                     # "PI" monogram browser-tab icon
 │   │   ├── og-image.jpg                    # Link preview image for LinkedIn, WhatsApp, etc.
 │   │   └── Praveen_Isukapalli_Resume.pdf   # Served by every "Resume" button
 │   ├── css/                # Loaded in this order
@@ -116,9 +116,9 @@ Breakpoints: `1240px` (compact logo), `1024px` (bento reflow), `960px` (mobile m
 
 1. Hero: typing headline, company intro, portrait with detail labels and impact metrics
 2. Systems: interactive web backend, batch processing and delivery flow diagrams
-3. Skills: bento grid of the core stack and tool categories
+3. Skills: bento grid of tool categories (AWS, backend, languages, databases, DevOps, tools)
 4. Experience: impact metrics and grouped achievements
 5. Projects: case-study cards with illustrative mockups
-6. Achievements: awards, certifications and education timeline
+6. Achievements: education timeline with highlighted grades beside awards, then a full-width row of certifications
 7. Contact: email (with copy button) and phone, social icon links and a validated form
 8. Footer

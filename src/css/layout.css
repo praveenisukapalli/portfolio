@@ -105,11 +105,18 @@
   color: var(--heading);
 }
 
-.logo-avatar {
+.logo-mark {
+  display: grid;
+  place-items: center;
   width: 40px;
   height: 40px;
-  border: 2px solid var(--primary);
-  border-radius: 50%;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #fff;
+  background: var(--gradient);
+  border-radius: 12px;
+  box-shadow: 0 6px 18px -6px var(--glow);
 }
 
 .logo-text small {
