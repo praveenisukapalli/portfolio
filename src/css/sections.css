@@ -1312,7 +1312,14 @@
   padding: 1.1rem 1.2rem;
 }
 
-.cert div {
+.cert-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.cert-info {
   display: flex;
   flex: 1;
   flex-direction: column;
@@ -1320,10 +1327,48 @@
   gap: 0.35rem;
 }
 
-.cert .icon {
+.cert-top > .icon {
   width: 22px;
   height: 22px;
   color: var(--accent-text);
+}
+
+/* The ::after stretches over the whole card, so clicking anywhere on it opens the certificate */
+.cert-view {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.2rem 0.55rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  transition: color var(--transition), border-color var(--transition);
+}
+
+.cert-view::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+}
+
+.cert-view .icon {
+  width: 0.9em;
+  height: 0.9em;
+}
+
+.cert:hover .cert-view,
+.cert-view:focus-visible {
+  color: var(--primary-text);
+  border-color: var(--primary);
+}
+
+.cert {
+  cursor: pointer;
 }
 
 .cert strong {

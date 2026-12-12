@@ -1,5 +1,5 @@
 // Entry point: index.html loads this file as a module, and it starts every feature below.
-import { initTheme, initNavigation, initTyping, initReveal, initClipboard, initSpotlight } from "./ui.js";
+import { initTheme, initNavigation, initTyping, initReveal, initClipboard, initSpotlight, initCertificates } from "./ui.js";
 import { initFlows } from "./flows.js";
 import { initContactForm } from "./contact.js";
 import { yearsOfExperience } from "./profile.js";
@@ -10,6 +10,8 @@ function initExperience() {
   document.querySelectorAll("[data-years]").forEach((node) => {
     node.textContent = years;
     if (node.dataset.count) node.dataset.count = years;
+    // The counter animation uses data-decimals; whole years like "5" need 0 so it doesn't end on "5.0".
+    if (node.dataset.decimals) node.dataset.decimals = years.includes(".") ? "1" : "0";
   });
 }
 
@@ -22,6 +24,7 @@ const features = [
   initReveal,
   initContactForm,
   initClipboard,
+  initCertificates,
   initSpotlight,
 ];
 

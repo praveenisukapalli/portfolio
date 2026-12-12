@@ -4,9 +4,10 @@
 const CAREER_START = new Date(2022, 5, 1); // Joined Infosys in June 2022
 const YEAR_MS = 365.25 * 24 * 60 * 60 * 1000;
 
-/** Years since CAREER_START, rounded to one decimal (e.g. "4.5"). */
+/** Years since CAREER_START, rounded to one decimal (e.g. "4.5"). Whole numbers drop the ".0" (e.g. "5"). */
 export function yearsOfExperience(now = new Date()) {
-  return (Math.round(((now - CAREER_START) / YEAR_MS) * 10) / 10).toFixed(1);
+  const years = Math.round(((now - CAREER_START) / YEAR_MS) * 10) / 10;
+  return Number.isInteger(years) ? String(years) : years.toFixed(1);
 }
 
 export const profile = {
@@ -19,7 +20,7 @@ export const typingPhrases = [
   "scalable APIs",
   "GraphQL services",
   "serverless workflows on AWS",
-  "event-driven systems",
+  "automated batch processes",
   "well-tested backends",
 ];
 

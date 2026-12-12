@@ -33,6 +33,7 @@ portfolio/
 │   │   ├── profile.webp                    # Hero portrait (optimized from the original PNG)
 │   │   ├── favicon.svg                     # "PI" monogram browser-tab icon
 │   │   ├── og-image.jpg                    # Link preview image for LinkedIn, WhatsApp, etc.
+│   │   ├── certificates/                   # Certificate images (WebP), loaded only when "View" is clicked
 │   │   └── Praveen_Isukapalli_Resume.pdf   # Served by every "Resume" button
 │   ├── css/                # Loaded in this order
 │   │   ├── tokens.css      # Design tokens (colors, fonts, spacing, motion) for both themes
@@ -45,7 +46,7 @@ portfolio/
 │       ├── main.js         # Entry module: boots each feature in isolation
 │       ├── profile.js      # Data: system flows, typing phrases, contact endpoint, experience start date
 │       ├── dom.js          # Helpers: $, el(), icon()
-│       ├── ui.js           # Theme, navigation, typing, scroll reveal, spotlight, toasts, clipboard
+│       ├── ui.js           # Theme, navigation, typing, scroll reveal, spotlight, toasts, clipboard, certificate viewer
 │       ├── flows.js        # "How I build" system diagrams
 │       └── contact.js      # Contact form (Formspree)
 ```
@@ -119,6 +120,6 @@ Breakpoints: `1240px` (compact logo), `1024px` (bento reflow), `960px` (mobile m
 3. Skills: bento grid of tool categories (AWS, backend, languages, databases, DevOps, tools)
 4. Experience: impact metrics and grouped achievements
 5. Projects: case-study cards with illustrative mockups
-6. Achievements: education timeline with highlighted grades beside awards, then a full-width row of certifications
+6. Achievements: education timeline with highlighted grades beside awards, then a full-width row of certifications (each opens the full certificate in a pop-up)
 7. Contact: email (with copy button) and phone, social icon links and a validated form
 8. Footer

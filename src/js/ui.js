@@ -301,6 +301,40 @@ export function initReveal() {
   items.forEach((item) => observer.observe(item));
 }
 
+// ---------- Certificate viewer ----------
+// Buttons with data-cert="image path" open #certDialog. The image is created only on click,
+// so certificates add nothing to the initial page load.
+export function initCertificates() {
+  const dialog = $("#certDialog");
+  const body = $("#certDialogBody");
+  const title = $("#certDialogTitle");
+  if (!dialog || !body || typeof dialog.showModal !== "function") return;
+
+  document.addEventListener("click", (event) => {
+    const button = event.target.closest("[data-cert]");
+    if (!button) return;
+    title.textContent = button.dataset.certTitle;
+    body.replaceChildren(el("img", { src: button.dataset.cert, alt: `${button.dataset.certTitle} certificate` }));
+    dialog.showModal();
+    document.body.classList.add("is-locked");
+  });
+
+  const close = () => {
+    if (dialog.open) dialog.close();
+    document.body.classList.remove("is-locked");
+  };
+
+  // Close with the X button or by clicking the dark area outside the certificate.
+  dialog.addEventListener("click", (event) => {
+    if (event.target === dialog || event.target.closest("[data-close-dialog]")) close();
+  });
+  // Covers the browser's own Esc handling, plus our explicit Esc listener for browsers that skip it.
+  dialog.addEventListener("close", close);
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && dialog.open) close();
+  });
+}
+
 // ---------- Card spotlight ----------
 const HOVER_QUERY = window.matchMedia("(hover: hover) and (pointer: fine)");
 

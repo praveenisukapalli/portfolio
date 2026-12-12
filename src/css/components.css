@@ -311,6 +311,59 @@
   color: #fca5a5;
 }
 
+/* ---------- Certificate dialog ---------- */
+/* Native <dialog>: showModal() puts it on top, adds the ::backdrop and closes on Esc */
+.cert-dialog {
+  width: min(92vw, 960px);
+  max-height: 92vh;
+  margin: auto;
+  overflow: hidden;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+}
+
+.cert-dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.cert-dialog::backdrop {
+  background: var(--overlay);
+  backdrop-filter: blur(4px);
+}
+
+.cert-dialog-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 0.75rem 0.75rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.cert-dialog-head h3 {
+  font-size: 1rem;
+}
+
+.cert-dialog-body {
+  padding: 1rem;
+  overflow: auto;
+}
+
+/* Fits the whole certificate on screen: limited by the width and by the height left under the header */
+.cert-dialog-body img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  max-height: calc(92vh - 6rem);
+  margin-inline: auto;
+  border-radius: var(--radius-sm);
+}
+
 /* ---------- Toasts ---------- */
 .toast-region {
   position: fixed;
