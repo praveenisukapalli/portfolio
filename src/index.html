@@ -371,6 +371,62 @@
           <article class="project card spotlight reveal">
             <div class="project-visual" aria-hidden="true">
               <div class="mock">
+                <div class="mock-head">Live queue <small>Salon · open</small></div>
+                <svg class="chart" viewBox="0 0 320 150">
+                  <line class="chart-grid" x1="0" y1="20" x2="320" y2="20" />
+                  <line class="chart-grid" x1="0" y1="110" x2="320" y2="110" />
+                  <text class="chart-label" x="10" y="34">now serving</text>
+                  <text class="chart-label" x="174" y="34">you</text>
+                  <circle class="chart-dot" cx="196" cy="31" r="4" />
+                  <rect class="chart-bar is-low" x="10" y="44" width="40" height="56" rx="6" />
+                  <rect class="chart-bar" x="62" y="44" width="40" height="56" rx="6" />
+                  <rect class="chart-bar" x="114" y="44" width="40" height="56" rx="6" />
+                  <rect class="chart-bar" x="166" y="44" width="40" height="56" rx="6" />
+                  <rect class="chart-bar" x="218" y="44" width="40" height="56" rx="6" />
+                  <rect class="chart-bar" x="270" y="44" width="40" height="56" rx="6" />
+                  <polyline class="chart-forecast" points="186,124 30,124" />
+                  <text class="chart-label" x="20" y="145">#12</text>
+                  <text class="chart-label" x="72" y="145">#13</text>
+                  <text class="chart-label" x="124" y="145">#14</text>
+                  <text class="chart-label" x="176" y="145">#15</text>
+                  <text class="chart-label" x="228" y="145">#16</text>
+                  <text class="chart-label" x="280" y="145">#17</text>
+                </svg>
+                <div class="mock-legend">
+                  <span><i></i>Waiting</span>
+                  <span><i class="is-forecast"></i>Your wait</span>
+                </div>
+                <div class="mock-alert">
+                  <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-clock" /></svg>
+                  3 ahead of you, about 25–35 min. Relax at home for now.
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <p class="project-kicker">Web · Personal project</p>
+              <h3>TimeBack Queue</h3>
+              <p>Wait at home, not in the hall. A QR-based queue and token management system for salons and clinics that lets customers join a queue from their phone and wait remotely instead of in a crowded waiting hall. Built with Node.js, TypeScript and Express on an API-first design backed by automated integration tests.</p>
+              <ul class="check-list">
+                <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check" /></svg>Type-safe REST API on Express 5 and strict TypeScript, with health checks and centralized, consistent JSON error handling.</li>
+                <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check" /></svg>App factory (createApp()) kept separate from server startup (listen()), so integration tests run fast without opening a port.</li>
+                <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check" /></svg>Automated API integration tests with Mocha, Chai and Supertest.</li>
+                <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check" /></svg>Mobile-first, responsive UI with automatic dark mode based on system preference.</li>
+              </ul>
+              <ul class="tag-list" aria-label="Technologies used">
+                <li>Node.js</li><li>TypeScript</li><li>Express</li><li>HTML</li><li>CSS</li><li>Mocha</li><li>Chai</li><li>Supertest</li>
+              </ul>
+              <div class="project-links">
+                <a class="btn btn-ghost btn-sm" href="https://github.com/praveenisukapalli/timeback-queue" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-github" /></svg>
+                  View source
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project card spotlight reveal">
+            <div class="project-visual" aria-hidden="true">
+              <div class="mock">
                 <div class="mock-head">Compatibility <small>cosine similarity</small></div>
                 <div class="match">
                   <span class="avatar">A</span>
@@ -404,54 +460,6 @@
                   Watch demo
                 </a>
               </div>
-            </div>
-          </article>
-
-          <article class="project card spotlight reveal">
-            <div class="project-visual" aria-hidden="true">
-              <div class="mock">
-                <div class="mock-head">Sleep tracker <small>7d + forecast</small></div>
-                <svg class="chart" viewBox="0 0 320 150">
-                  <line class="chart-grid" x1="0" y1="20" x2="320" y2="20" />
-                  <line class="chart-grid" x1="0" y1="65" x2="320" y2="65" />
-                  <line class="chart-grid" x1="0" y1="110" x2="320" y2="110" />
-                  <rect class="chart-bar" x="8" y="48" width="22" height="82" rx="4" />
-                  <rect class="chart-bar" x="40" y="36" width="22" height="94" rx="4" />
-                  <rect class="chart-bar" x="72" y="56" width="22" height="74" rx="4" />
-                  <rect class="chart-bar" x="104" y="30" width="22" height="100" rx="4" />
-                  <rect class="chart-bar" x="136" y="50" width="22" height="80" rx="4" />
-                  <rect class="chart-bar is-low" x="168" y="74" width="22" height="56" rx="4" />
-                  <rect class="chart-bar is-low" x="200" y="66" width="22" height="64" rx="4" />
-                  <line class="chart-goal" x1="0" y1="52" x2="320" y2="52" />
-                  <polyline class="chart-forecast" points="211,66 245,78 278,88 310,96" />
-                  <circle class="chart-dot" cx="310" cy="96" r="4" />
-                  <text class="chart-label" x="12" y="145">Mon</text>
-                  <text class="chart-label" x="203" y="145">Sun</text>
-                  <text class="chart-label" x="262" y="145">forecast</text>
-                </svg>
-                <div class="mock-legend">
-                  <span><i></i>Actual</span>
-                  <span><i class="is-goal"></i>Goal</span>
-                  <span><i class="is-forecast"></i>AI forecast</span>
-                </div>
-                <div class="mock-alert">
-                  <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-alert" /></svg>
-                  Trending below your sleep goal. Try an earlier wind-down tonight.
-                </div>
-              </div>
-            </div>
-            <div class="project-body">
-              <p class="project-kicker">AI · Personal project</p>
-              <h3>HabitTwin</h3>
-              <p>An AI-powered habit intelligence platform that tracks sleep, exercise, spending and focus, then helps users stay on course toward their goals.</p>
-              <ul class="check-list">
-                <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check" /></svg>REST APIs in TypeScript, Node.js and Express for secure auth, habit management and daily logging.</li>
-                <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check" /></svg>Time-series analytics to surface behavioral trends over time.</li>
-                <li><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-check" /></svg>AI forecasting that predicts habit patterns and sends proactive alerts when users drift.</li>
-              </ul>
-              <ul class="tag-list" aria-label="Technologies used">
-                <li>TypeScript</li><li>Node.js</li><li>Express</li><li>REST APIs</li><li>AI Forecasting</li>
-              </ul>
             </div>
           </article>
 
