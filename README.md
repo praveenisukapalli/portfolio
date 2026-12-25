@@ -16,7 +16,15 @@ npm start      # http://localhost:3000 (set PORT to change it)
 - Scroll progress bar, scroll-spy navigation, reveal animations, animated counters and cursor spotlight cards.
 - Contact form with inline validation, a character counter, toasts and a honeypot. It sends messages to your email through [Formspree](https://formspree.io) (set the form ID in `contactEndpoint` in `src/js/profile.js`).
 - Accessibility: skip link, focus-visible styles, ARIA tabs/listbox/dialog patterns, `prefers-reduced-motion` support, and a page that stays fully readable without JavaScript.
-- SEO: meta/Open Graph tags with a 1200×630 share image (`assets/og-image.jpg`), JSON-LD `Person` schema and `robots.txt`. The browser-tab icon is the "PI" monogram in `assets/favicon.svg`. The share image is referenced by its raw GitHub URL so link previews work on any host; switch it to your own domain once you have one.
+- SEO: canonical URL, meta/Open Graph tags with a 1200×630 share image (`assets/og-image.jpg`), JSON-LD `Person` schema, `robots.txt` and `sitemap.xml`, all pointing at `https://ipraveen.in`. The browser-tab icon is the "PI" monogram in `assets/favicon.svg`.
+
+## Deployment
+
+The site is live at **https://ipraveen.in**, hosted on [Vercel](https://vercel.com). Every push to `main` redeploys it.
+
+- `vercel.json` publishes the `src/` folder as-is (no build step) and sends the same security headers (CSP and others) as `server.js`. If you change one, update the other.
+- Vercel serves `src/404.html` for unknown paths.
+- The domain is registered at GoDaddy. In GoDaddy DNS, `@` has an `A` record and `www` has a `CNAME` record, using the values shown in Vercel under **Project → Settings → Domains**. `www.ipraveen.in` redirects to `ipraveen.in`.
 
 ## Project structure
 
@@ -24,10 +32,12 @@ npm start      # http://localhost:3000 (set PORT to change it)
 portfolio/
 ├── package.json            # npm start (no dependencies)
 ├── server.js               # Static server (gzip, ETag/304, CSP, 404 page)
+├── vercel.json             # Production hosting: publish src/, security headers
 ├── src/
 │   ├── index.html          # All page content (static, crawlable)
 │   ├── 404.html            # Custom not-found page
 │   ├── robots.txt
+│   ├── sitemap.xml
 │   ├── assets/
 │   │   ├── icons.svg                       # SVG sprite, used via <use href="assets/icons.svg#i-name">
 │   │   ├── profile.webp                    # Hero portrait (optimized from the original PNG)

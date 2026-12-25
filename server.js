@@ -10,7 +10,7 @@ const gzip = promisify(zlib.gzip);
 const PORT = process.env.PORT || 3000;
 const PUBLIC_DIR = path.join(__dirname, "src");
 const NOT_FOUND_PAGE = path.join(PUBLIC_DIR, "404.html");
-const COMPRESSIBLE = new Set([".html", ".css", ".js", ".json", ".svg", ".txt"]);
+const COMPRESSIBLE = new Set([".html", ".css", ".js", ".json", ".svg", ".txt", ".xml"]);
 const MIN_GZIP_BYTES = 1024;
 
 const MIME_TYPES = {
@@ -26,11 +26,13 @@ const MIME_TYPES = {
   ".ico": "image/x-icon",
   ".pdf": "application/pdf",
   ".txt": "text/plain; charset=utf-8",
+  ".xml": "application/xml; charset=utf-8",
   ".woff2": "font/woff2",
 };
 
 // Sent with every response. The CSP only allows scripts and styles from this site (so no inline
 // scripts or styles), plus Google Fonts and Formspree for the contact form.
+// Production (Vercel) sends the same headers from vercel.json; keep the two in sync.
 const SECURITY_HEADERS = {
   "Content-Security-Policy": [
     "default-src 'self'",
