@@ -30,15 +30,15 @@ const MIME_TYPES = {
   ".woff2": "font/woff2",
 };
 
-// Sent with every response. The CSP only allows scripts and styles from this site (so no inline
-// scripts or styles), plus Google Fonts and Formspree for the contact form.
+// Sent with every response. The CSP only allows scripts, styles and fonts from this site (so no
+// inline scripts or styles), plus Formspree for the contact form.
 // Production (Vercel) sends the same headers from vercel.json; keep the two in sync.
 const SECURITY_HEADERS = {
   "Content-Security-Policy": [
     "default-src 'self'",
     "script-src 'self'",
-    "style-src 'self' https://fonts.googleapis.com",
-    "font-src https://fonts.gstatic.com",
+    "style-src 'self'",
+    "font-src 'self'",
     "img-src 'self' data:",
     "connect-src 'self' https://formspree.io",
     "object-src 'none'",

@@ -23,6 +23,7 @@ npm start      # http://localhost:3000 (set PORT to change it)
 The site is live at **https://ipraveen.in**, hosted on [Vercel](https://vercel.com). Every push to `main` redeploys it.
 
 - `vercel.json` publishes the `src/` folder as-is (no build step) and sends the same security headers (CSP and others) as `server.js`. If you change one, update the other.
+- Caching: `src/assets/*` is cached for 1 day (then refreshed in the background), and `src/fonts/*` for 1 year. Changes to the resume or photos can take up to a day to reach returning visitors. Never change a font file in place; give it a new file name instead.
 - Vercel serves `src/404.html` for unknown paths.
 - The domain is registered at GoDaddy. In GoDaddy DNS, `@` has an `A` record and `www` has a `CNAME` record, using the values shown in Vercel under **Project → Settings → Domains**. `www.ipraveen.in` redirects to `ipraveen.in`.
 
@@ -32,7 +33,7 @@ The site is live at **https://ipraveen.in**, hosted on [Vercel](https://vercel.c
 portfolio/
 ├── package.json            # npm start (no dependencies)
 ├── server.js               # Static server (gzip, ETag/304, CSP, 404 page)
-├── vercel.json             # Production hosting: publish src/, security headers
+├── vercel.json             # Production hosting: publish src/, security + cache headers
 ├── src/
 │   ├── index.html          # All page content (static, crawlable)
 │   ├── 404.html            # Custom not-found page
@@ -40,11 +41,12 @@ portfolio/
 │   ├── sitemap.xml
 │   ├── assets/
 │   │   ├── icons.svg                       # SVG sprite, used via <use href="assets/icons.svg#i-name">
-│   │   ├── profile.webp                    # Hero portrait (optimized from the original PNG)
+│   │   ├── profile-{240,480,720}.webp      # Hero portrait in 3 widths; the browser picks one via srcset
 │   │   ├── favicon.svg                     # "PI" monogram browser-tab icon
 │   │   ├── og-image.jpg                    # Link preview image for LinkedIn, WhatsApp, etc.
 │   │   ├── certificates/                   # Certificate images (WebP), loaded only when "View" is clicked
 │   │   └── Praveen_Isukapalli_Resume.pdf   # Served by every "Resume" button
+│   ├── fonts/              # Self-hosted Latin variable fonts (WOFF2), declared in tokens.css
 │   ├── css/                # Loaded in this order
 │   │   ├── tokens.css      # Design tokens (colors, fonts, spacing, motion) for both themes
 │   │   ├── base.css        # Reset, typography, a11y helpers, reveal + reduced-motion rules
@@ -80,6 +82,8 @@ All tokens live in `src/css/tokens.css` as CSS variables. Change them there and 
 | Mono     | [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono) | 400, 500      | Photo labels, eyebrows, tags, 404 terminal  |
 
 Type scale: hero `clamp(2.2rem, 4.6vw, 3.6rem)`, section title `clamp(1.6rem, 3.2vw, 2.25rem)`, body `1rem` at line-height `1.7`.
+
+The fonts are self-hosted from `src/fonts/` (Latin subset, one variable WOFF2 per family), not loaded from Google Fonts. This avoids extra connections before text can render.
 
 ### Color palette
 

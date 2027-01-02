@@ -22,9 +22,9 @@
   <meta name="twitter:card" content="summary_large_image" />
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" />
+  <!-- Fonts are otherwise only discovered after the CSS is parsed; start them right away -->
+  <link rel="preload" as="font" type="font/woff2" href="fonts/inter-latin.woff2" crossorigin />
+  <link rel="preload" as="font" type="font/woff2" href="fonts/space-grotesk-latin.woff2" crossorigin />
 
   <!-- Order matters: tokens (variables) first, then base, layout, components and sections -->
   <link rel="stylesheet" href="css/tokens.css" />
@@ -152,7 +152,7 @@
         </div>
 
         <figure class="hero-photo">
-          <img src="assets/profile.webp" alt="Praveen Isukapalli" width="900" height="1058" fetchpriority="high" decoding="async" />
+          <img src="assets/profile-720.webp" srcset="assets/profile-240.webp 240w, assets/profile-480.webp 480w, assets/profile-720.webp 720w" sizes="(max-width: 960px) 240px, 360px" alt="Praveen Isukapalli" width="720" height="846" fetchpriority="high" />
           <!-- Floating badges around the photo; positions are set in sections.css (.note-company, .note-location, .note-cs) -->
           <span class="photo-note note-company"><span class="note-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-building" /></svg></span>Infosys</span>
           <span class="photo-note note-location"><span class="note-icon"><svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-map-pin" /></svg></span>Hyderabad, India</span>
@@ -457,9 +457,9 @@
                 <li>Python</li><li>Machine Learning</li><li>Decision Tree</li><li>Cosine Similarity</li>
               </ul>
               <div class="project-links">
-                <a class="btn btn-ghost btn-sm" href="https://youtu.be/SyNRKl84N1o" target="_blank" rel="noopener noreferrer">
-                  <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-play" /></svg>
-                  Watch demo
+                <a class="btn btn-ghost btn-sm" href="https://github.com/praveenisukapalli/roommate-recommender-system" target="_blank" rel="noopener noreferrer">
+                  <svg class="icon" aria-hidden="true"><use href="assets/icons.svg#i-github" /></svg>
+                  View source
                 </a>
               </div>
             </div>
@@ -482,7 +482,7 @@
                       <i class="mini-line is-short"></i>
                       <span class="mini-btns"><i></i><i></i></span>
                     </div>
-                    <img class="mini-photo" src="assets/profile.webp" alt="" width="900" height="1058" loading="lazy" />
+                    <img class="mini-photo" src="assets/profile-480.webp" srcset="assets/profile-240.webp 240w, assets/profile-480.webp 480w, assets/profile-720.webp 720w" sizes="200px" alt="" width="720" height="846" loading="lazy" decoding="async" />
                   </div>
                   <div class="mini-metrics"><i></i><i></i><i></i><i></i></div>
                 </div>

@@ -29,27 +29,28 @@
   mask-image: radial-gradient(ellipse 80% 60% at 50% 0%, #000 30%, transparent 75%);
 }
 
+/* Soft glows drawn with radial gradients; a large filter: blur() here is very costly to paint on phones */
 .backdrop-orb {
   position: absolute;
-  width: 46vw;
-  height: 46vw;
-  max-width: 640px;
-  max-height: 640px;
+  width: 70vw;
+  height: 70vw;
+  max-width: 960px;
+  max-height: 960px;
   border-radius: 50%;
-  filter: blur(120px);
+  background: radial-gradient(closest-side, var(--orb-color) 25%, transparent);
   opacity: 0.18;
 }
 
 .backdrop-orb.one {
-  top: -14%;
-  left: -8%;
-  background: var(--primary);
+  top: -26%;
+  left: -20%;
+  --orb-color: var(--primary);
 }
 
 .backdrop-orb.two {
-  top: 8%;
-  right: -12%;
-  background: var(--accent);
+  top: -4%;
+  right: -24%;
+  --orb-color: var(--accent);
   opacity: 0.1;
 }
 
